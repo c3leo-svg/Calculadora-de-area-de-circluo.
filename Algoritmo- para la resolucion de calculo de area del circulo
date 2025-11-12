@@ -1,0 +1,24 @@
+PROBLEMATICA: EL USUARIO QUIERE SABER EL AREA DE UN CIRCULO TENIENDO EL RADIO
+
+Algoritmo
+-----------------------------
+Paso 1: Solicitar al usuario que "Ingrese el radio del circulo: " 
+Asignar variable ingresada a numero float
+-----------------------------
+Paso 2: Hacer el calculo del aera con la furmola de pi.radio2
+-----------------------------
+Paso 3: Mostrar el resultado del area para el radio ingresado
+-----------------------------
+
+Pseudocodigo
+-----------------------------
+Inicio
+
+    # Paso 2: Solicitar "Ingrese el radio del circulo: "
+
+    # Paso 3: Hacer el calculo matematico usando la formula de pi.radio2
+
+    # Paso 4: Mostrar "El resultado de area del circulo para el", radio, "es", area.
+
+Fin
+-----------------------------
